@@ -1,0 +1,3 @@
+mcp
+pycti
+python-dotenv
